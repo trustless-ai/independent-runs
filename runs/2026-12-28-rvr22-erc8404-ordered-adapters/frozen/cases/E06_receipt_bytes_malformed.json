@@ -1,0 +1,27 @@
+{
+ "candidate": {
+  "claim": {
+   "schema": "rvr.claim.sha256-equals.v0",
+   "operation": "SHA256_EQUALS",
+   "evidenceMember": "subject",
+   "expectedDigest": "8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8"
+  },
+  "evidenceSet": {
+   "schema": "rvr.evidence-set.v0",
+   "members": [
+    {
+     "id": "subject",
+     "status": "PRESENT",
+     "mediaType": "application/octet-stream",
+     "byteLength": "5",
+     "digest": "8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8"
+    }
+   ]
+  },
+  "payloadsBase64": {
+   "subject": "YWxwaGE="
+  }
+ },
+ "originalBase64": "eyJldmFsdWF0aW9uIjp7ImV2aWRlbmNlTWVtYmVyIjoic3ViamVjdCIsImV4cGVjdGVkRGlnZXN0IjoiOGVkM2Y2YWQ2ODViOTU5ZWFkNzAyMjUxOGUxYWY3NmNkODE2ZjhlOGVjN2NjZGRhMWVkNDAxOGU4ZjIyMjNmOCIsIm9ic2VydmVkRGlnZXN0IjoiOGVkM2Y2YWQ2ODViOTU5ZWFkNzAyMjUxOGUxYWY3NmNkODE2ZjhlOGVjN2NjZGRhMWVkNDAxOGU4ZjIyMjNmOCIsIm9wZXJhdGlvbiI6IlNIQTI1Nl9FUVVBTFMifSwib3V0Y29tZSI6IlZFUklGSUVEIiwicmVhc29uQ29kZSI6InJ2ci52MC5kaWdlc3RfbWF0Y2giLCJzY2hlbWEiOiJydnIuY2Fub25pY2FsLXJlc3VsdC52MCJ9",
+ "receiptBase64": "e25vdCBqc29u"
+}
