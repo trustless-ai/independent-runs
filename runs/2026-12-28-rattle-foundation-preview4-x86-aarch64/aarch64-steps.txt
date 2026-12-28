@@ -1,0 +1,16 @@
+2026-12-27T19:43:24Z job 2382679 host cna0056.deucalion.macc.fccn.pt arch aarch64
+              total        used        free      shared  buff/cache   available
+Mem:             31           2          28           0           0          28
+2026-12-27T19:43:25Z antt (preview 4 @9e578227, built on A64FX): 9fec283ad2e989bd 879d69897c14f822 ; python 3.14.2 forkserver
+2026-12-27T19:54:28Z restored Mathlib tree + elan in 11 min
+2026-12-27T19:54:54Z Lake accepts R1's restored build (no rebuild)
+2026-12-27T19:54:56Z compiled files: 36124, list sha256 1c7c29859c2a0275 (R1: 1c7c29859c2a0275)
+2026-12-27T19:55:12Z rattle 9e578227, check.py 982b29634760af6f
+2026-12-27T19:56:52Z a-small: small exit 0, 1:40.02, peak RSS 2.1 GiB, last: PASSED: 3877 of 3877 declarations; each kernel checked 9046 items. The axioms and statements, with all that they mention, are in /tmp/r1-2368781/work-a-small/statements
+2026-12-27T19:58:31Z a-base: base exit 0, 1:38.83, peak RSS 8.5 GiB, last: PASSED: 350 of 350 declarations; each kernel checked 5378 items. The axioms and statements, with all that they mention, are in /tmp/r1-2368781/work-a-base/statements
+2026-12-27T21:02:19Z a-mathlib: mathlib exit 0, 1:03:47, peak RSS 17.7 GiB, last: PASSED: 532624 of 532624 declarations; each kernel checked 571565 items. The axioms and statements, with all that they mention, are in /tmp/r1-2368781/work-a-mathlib/statements
+2026-12-28T00:53:12Z a-held: held exit 0, 3:50:46, peak RSS 24.9 GiB, last: PASSED: 562741 of 562741 declarations; each kernel checked 2923024 items. The axioms and statements, with all that they mention, are in /tmp/r1-2368781/work-a-held/statements
+2026-12-28T00:53:12Z a-held: roots 582526 lines, sha256 0aad476f7afdd4c4 (earlier: 0aad476f7afdd4c4)
+2026-12-28T02:08:36Z a-library: library exit 0, 1:15:14, peak RSS 10.9 GiB, last: PASSED: 401565 declarations in 11162 modules of the library; each kernel checked 1281234 items. The axioms and statements, with all that they mention, are in /tmp/r1-2368781/work-a-library/statements
+2026-12-28T02:08:42Z tracked files changed in rattle: 0
+2026-12-28T02:08:42Z p4 arm done
