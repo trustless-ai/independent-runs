@@ -1,0 +1,26 @@
+{
+ "S1_inconsistent_original_receipt_agrees": {
+  "originalChecks": "FAILED",
+  "reason": "ORIGINAL_RESULT_INVALID",
+  "step": "4d",
+  "tag": "GATE_REJECTED"
+ },
+ "S5_original_duplicate_key": {
+  "originalChecks": "FAILED",
+  "reason": "ORIGINAL_INGRESS_INVALID",
+  "step": "4d",
+  "tag": "GATE_REJECTED"
+ },
+ "S6_original_number": {
+  "originalChecks": "FAILED",
+  "reason": "ORIGINAL_INGRESS_INVALID",
+  "step": "4d",
+  "tag": "GATE_REJECTED"
+ },
+ "S7_original_bom": {
+  "originalChecks": "FAILED",
+  "reason": "ORIGINAL_INGRESS_INVALID",
+  "step": "4d",
+  "tag": "GATE_REJECTED"
+ }
+}
