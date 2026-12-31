@@ -1,0 +1,362 @@
+{
+ "E00_alpha": {
+  "evaluationPerformed": true,
+  "note": "",
+  "originalChecks": "SUPPLIED_VALIDATED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "IDENTICAL",
+  "step": "10",
+  "tag": "REPRODUCED",
+  "verificationOutcome": "VERIFIED"
+ },
+ "E01_alpha_no_original": {
+  "evaluationPerformed": true,
+  "note": "step 9 equality -> witness, then step 10",
+  "originalChecks": "MATCHING_WITNESS_VALIDATED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "IDENTICAL",
+  "step": "10",
+  "tag": "REPRODUCED",
+  "verificationOutcome": "VERIFIED"
+ },
+ "E02_extra_member_and_missing_payload": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "RECEIPT_SHAPE",
+  "step": "1",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E03_bad_outcome_enum_and_profile_digest": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "RECEIPT_SHAPE",
+  "step": "1",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E04_reason_not_string_and_missing_payload": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "RECEIPT_SHAPE",
+  "step": "1",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E05_uppercase_digest_and_missing_payload": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "RECEIPT_SHAPE",
+  "step": "1",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E06_receipt_bytes_malformed": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "RECEIPT_SHAPE",
+  "step": "1",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E07_unknown_reason_and_missing_payload": {
+  "evaluationPerformed": false,
+  "note": "namespace only at 4c",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+  "step": "3",
+  "tag": "CANNOT_RECOMPUTE",
+  "verificationOutcome": null
+ },
+ "E08_unknown_reason_only": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "UNKNOWN_REASON",
+  "step": "4c",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E09_unknown_reason_no_original": {
+  "evaluationPerformed": false,
+  "note": "4c before step 9",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "UNKNOWN_REASON",
+  "step": "4c",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E10_profile_digest_and_missing_payload": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+  "step": "2",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E11_profile_digest_and_unknown_reason": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+  "step": "2",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E12_missing_payload_and_malformed_original": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+  "step": "3",
+  "tag": "CANNOT_RECOMPUTE",
+  "verificationOutcome": null
+ },
+ "E13_missing_payload_and_diverged_digest": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+  "step": "3",
+  "tag": "CANNOT_RECOMPUTE",
+  "verificationOutcome": null
+ },
+ "E14_no_status_and_missing_payload": {
+  "evaluationPerformed": false,
+  "note": "sequence deferred, 4d passes, closure fails",
+  "originalChecks": "SUPPLIED_VALIDATED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "CLOSURE_INVALID",
+  "step": "5",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E15_empty_id_and_missing_payload": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "SUPPLIED_VALIDATED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "CLOSURE_INVALID",
+  "step": "5",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E16_one_unusable_status_defers_all": {
+  "evaluationPerformed": false,
+  "note": "PRESENT subject has no payload but the whole sequence is deferred",
+  "originalChecks": "SUPPLIED_VALIDATED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "CLOSURE_INVALID",
+  "step": "5",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E17_missing_digest_does_not_defer": {
+  "evaluationPerformed": false,
+  "note": "usable status+id, so availability is checked: subject missing",
+  "originalChecks": "NOT_REACHED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+  "step": "3",
+  "tag": "CANNOT_RECOMPUTE",
+  "verificationOutcome": null
+ },
+ "E18_supplied_original_projection_mismatch": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "FAILED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "ORIGINAL_PROJECTION_MISMATCH",
+  "step": "4d",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E19_original_malformed": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "FAILED",
+  "rawOriginal": "INGRESS_REJECTED",
+  "reason": "ORIGINAL_INGRESS_INVALID",
+  "step": "4d",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E20_original_empty_bytes": {
+  "evaluationPerformed": false,
+  "note": "empty is present, not absent",
+  "originalChecks": "FAILED",
+  "rawOriginal": "INGRESS_REJECTED",
+  "reason": "ORIGINAL_INGRESS_INVALID",
+  "step": "4d",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E21_original_null": {
+  "evaluationPerformed": false,
+  "note": "ALT: ORIGINAL_INGRESS_INVALID if ingress demands an object",
+  "originalChecks": "FAILED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "ORIGINAL_RESULT_INVALID",
+  "step": "4d",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E22_original_noncanonical_whitespace": {
+  "evaluationPerformed": false,
+  "note": "ALT: ORIGINAL_INGRESS_INVALID if strict canonical parse is the ingress",
+  "originalChecks": "FAILED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "RAW_ORIGINAL_MISMATCH",
+  "step": "4d",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E23_supplied_original_digest_mismatch": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "FAILED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+  "step": "4d",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E24_unsolicited_delivery": {
+  "evaluationPerformed": true,
+  "note": "no authenticated obligation",
+  "originalChecks": "SUPPLIED_VALIDATED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "IDENTICAL",
+  "step": "10",
+  "tag": "REPRODUCED",
+  "verificationOutcome": "VERIFIED"
+ },
+ "E25_payload_bytes_differ_from_descriptor": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "SUPPLIED_VALIDATED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "CLOSURE_INVALID",
+  "step": "5",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E26_duplicate_payload_entries": {
+  "evaluationPerformed": false,
+  "note": "availability satisfied; multiplicity at 5",
+  "originalChecks": "SUPPLIED_VALIDATED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "CLOSURE_INVALID",
+  "step": "5",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E27_payload_for_unavailable_member": {
+  "evaluationPerformed": false,
+  "note": "",
+  "originalChecks": "SUPPLIED_VALIDATED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "CLOSURE_INVALID",
+  "step": "5",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E28_witness_projection_mismatch": {
+  "evaluationPerformed": true,
+  "note": "",
+  "originalChecks": "FAILED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "ORIGINAL_PROJECTION_MISMATCH",
+  "step": "9",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ },
+ "E29_no_original_digest_diverged": {
+  "evaluationPerformed": true,
+  "note": "",
+  "originalChecks": "NO_MATCHING_WITNESS",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+  "step": "9",
+  "tag": "DIVERGED",
+  "verificationOutcome": "VERIFIED"
+ },
+ "E30_diverged_digest_masks_projection": {
+  "evaluationPerformed": true,
+  "note": "mismatch arm leaves projections unvalidated",
+  "originalChecks": "NO_MATCHING_WITNESS",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+  "step": "9",
+  "tag": "DIVERGED",
+  "verificationOutcome": "VERIFIED"
+ },
+ "E31_unavailable_member_no_original": {
+  "evaluationPerformed": true,
+  "note": "",
+  "originalChecks": "NO_MATCHING_WITNESS",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+  "step": "9",
+  "tag": "DIVERGED",
+  "verificationOutcome": "UNVERIFIABLE"
+ },
+ "E32_identity_only_divergence_no_original": {
+  "evaluationPerformed": true,
+  "note": "result digest matches -> witness; evidenceSet digest differs",
+  "originalChecks": "MATCHING_WITNESS_VALIDATED",
+  "rawOriginal": "NOT_PERFORMED",
+  "reason": "IDENTITY_DIVERGED",
+  "step": "10",
+  "tag": "DIVERGED",
+  "verificationOutcome": "VERIFIED"
+ },
+ "E33_unavailable_member_supplied_original": {
+  "evaluationPerformed": true,
+  "note": "",
+  "originalChecks": "SUPPLIED_VALIDATED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "IDENTITY_DIVERGED",
+  "step": "10",
+  "tag": "DIVERGED",
+  "verificationOutcome": "UNVERIFIABLE"
+ },
+ "E34_consistent_new_payload_refuted": {
+  "evaluationPerformed": true,
+  "note": "",
+  "originalChecks": "SUPPLIED_VALIDATED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "IDENTITY_DIVERGED",
+  "step": "10",
+  "tag": "DIVERGED",
+  "verificationOutcome": "REFUTED"
+ },
+ "E35_receipt_and_original_agree_on_refuted": {
+  "evaluationPerformed": false,
+  "note": "the original is schema-valid but violates the profile rule outcome/reason must follow observed vs expected digests; ALT: step 10 DIVERGED VERIFIED if 4d checks only shape",
+  "originalChecks": "FAILED",
+  "rawOriginal": "INGRESS_PASSED",
+  "reason": "ORIGINAL_RESULT_INVALID",
+  "step": "4d",
+  "tag": "GATE_REJECTED",
+  "verificationOutcome": null
+ }
+}
