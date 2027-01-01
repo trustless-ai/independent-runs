@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: >-
+  This repository is CC0: you may use it without asking and without credit.
+  If these runs help your work, we ask (we do not require) that you cite them
+  as below, with the commit you used.
+title: "independent-runs: independent derivations and replays for the trustless-ai working group"
+type: dataset
+authors:
+  - name: "Vértice Criativo"
+    website: "https://verticecriativo.pt"
+repository-code: "https://github.com/trustless-ai/independent-runs"
+url: "https://huggingface.co/datasets/Vertice-Criativo/lean-proof-replays"
+license: CC0-1.0
+keywords:
+  - lean4
+  - formal-verification
+  - reproducibility
+  - independent-replay
