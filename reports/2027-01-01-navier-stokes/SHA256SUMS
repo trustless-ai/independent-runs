@@ -1,0 +1,7 @@
+638ffdf20cf774113d301bd4e22fa51280243849f62532924364482c30bb4267  evidence/navier-stokes-2027-01-01/SUMMARY.md
+f5c2da03d43437d5528ac281d675bfc6cbc33d13e4207d8c0b7bcc2a5c0f019d  evidence/navier-stokes-2027-01-01/hashes/INPUTS.sha256
+aab34c855d6fb2a3f996a39cf819fd375ad7203b776829a91b3ae6aa6df42afe  evidence/navier-stokes-2027-01-01/hashes/RECORD.md
+4fed98a3b83583af7e45c108f2e6ea9021972fcf0cee318be8e4a5459a923c66  evidence/navier-stokes-2027-01-01/statements/INPUTS.sha256
+11f8247ba5c46c4d625c279955d673239606267aafbe73b004faf5685b16e769  evidence/navier-stokes-2027-01-01/statements/RECORD.md
+cb1ee415221a84935d0cece630a6092a433301a0dfc5d820002944f2d433345b  evidence/navier-stokes-2027-01-01/statements/fc-vs-oa.txt
+d66644936a42647e427897f6f100c3ab0d4139a89d2f6996fff955deb4dc48c0  evidence/navier-stokes-2027-01-01/statements/lean_decls.py
